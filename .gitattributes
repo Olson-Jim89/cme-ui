@@ -1,0 +1,11 @@
+* text=auto
+
+# Preserve LF endings for generated files and assets
+*.dart text eol=lf
+*.cc text eol=lf
+*.h text eol=lf
+*.cmake text eol=lf
+*.swift text eol=lf
+*.html text eol=lf
+*.lock text eol=lf
+.metadata text eol=lf
